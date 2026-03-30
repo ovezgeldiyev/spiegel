@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Overview</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <div class="header__inner-logo">
+            GRAFICKÝ <br />
+            MANUÁL <br />
+            PRO <br />
+            PRODEJNY <br />
+            KOMPLET <br />
+            DATA
+          </div>
+          <div class="header__inner-side">
+            <nav class="nav" id="menu">
+              <ul class="nav__inner">
+                <li>
+                  <a href="#" class="active"> Katalog </a>
+                </li>
+                <li>
+                  <a href="#"> Grafický manuál </a>
+                </li>
+                <li>
+                  <a href="#"> podmínky užití </a>
+                </li>
+                <li>
+                  <a href="#"> Kontakt </a>
+                </li>
+                <a href="#" class="header__inner-link"> Prodejna Praha 7 </a>
+              </ul>
+            </nav>
+            <div class="header__inner-buttons">
+              <a href="#" class="header__inner-link"> Prodejna Praha 7 </a>
+              <div class="cart">
+                <div class="cart__icon">
+                  <img src="./images/icons/cart.svg" alt="" />
+                </div>
+                <span> 15 </span>
+              </div>
+              <div class="burger" id="menuBtn">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header end
+    =========================================== -->
+    <main class="main">
+      <!-- sector start
+    =========================================== -->
+      <section class="sector">
+        <div class="auto__container">
+          <div class="sector__inner">
+            <div class="sector__inner-side">
+              <div class="menu uniq">
+                <div class="menu__title">
+                  <h6>Menu</h6>
+                </div>
+                <div class="menu__content">
+                  <a href="#" class="menuItem__link">
+                    Osobní údaje
+                    <span class="menu__chevron">
+                      <svg>
+                        <use xlink:href="#chevron-right"></use>
+                      </svg>
+                    </span>
+                  </a>
+                  <a href="#" class="menuItem__link">
+                    Přehled objednávek
+                    <span class="menu__chevron">
+                      <svg>
+                        <use xlink:href="#chevron-right"></use>
+                      </svg>
+                    </span>
+                  </a>
+                  <a href="#" class="menuItem__link active">
+                    Generovat objednávku
+                    <span class="menu__chevron">
+                      <svg>
+                        <use xlink:href="#chevron-right"></use>
+                      </svg>
+                    </span>
+                  </a>
+                  <a href="#" class="menuItem__link">
+                    Košík
+                    <span class="menu__chevron">
+                      <svg>
+                        <use xlink:href="#chevron-right"></use>
+                      </svg>
+                    </span>
+                  </a>
+                </div>
+                <div class="menu__foot">
+                  <a href="#" class="button secondary"> ODHLÁSIT SE </a>
+                </div>
+              </div>
+            </div>
+            <div class="sector__inner-main">
+              <form action="" class="search">
+                <input type="search" placeholder="Vyhledávání" />
+                <button type="submit">
+                  <svg>
+                    <use xlink:href="#search"></use>
+                  </svg>
+                </button>
+              </form>
+              <div class="sector__inner-title">
+                <h4>Objednávkový košík</h4>
+              </div>
+              <div class="overview">
+                <table class="overviewTable">
+                  <thead>
+                    <tr>
+                      <th>Číslo objednávky</th>
+                      <th>Datum a čas</th>
+                      <th>Počet kusů</th>
+                      <th>Stáhnout PDF</th>
+                      <th>Stáhnout XLS</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12570
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>06.11.2024 08:33:11</h6>
+                          <p>testovaci prodejna</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        3 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12560
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>29.06.2023 10:18:06</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        1 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12559
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>22.05.2023 07:52:05</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        1 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12556
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.05.2023 12:15:05</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        6 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12555
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.05.2023 12:13:05</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        5 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12554
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.05.2023 12:04:05</h6>
+                          <p>test</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        3 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12553
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>19.04.2023 08:53:04</h6>
+                          <p>test</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        1 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12551
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.04.2023 13:02:04</h6>
+                          <p>a</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        1 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12550
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.04.2023 12:53:04</h6>
+                          <p>test</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        2 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12549
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.04.2023 12:48:04</h6>
+                          <p>testovaci prodejna</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        3 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        12548
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>06.11.2024 08:33:11</h6>
+                          <p>test</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        3 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        25
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>11.11.2022 20:07:11</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        4 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        22
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>07.11.2022 08:56:11</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        33 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        21
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>07.11.2022 08:55:11</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        2 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        16
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>30.10.2022 10:08:10</h6>
+                          <p>Testovací</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        4 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        15
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>30.10.2022 10:03:10</h6>
+                          <p>Objednávka pro prodejnu č. 15</p>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        5 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td>
+                        <div class="overviewTable__head">Číslo objednávky</div>
+                        14
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Datum a čas</div>
+                        <div class="overviewTable__date">
+                          <h6>30.10.2022 10:01:10</h6>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Počet kusů</div>
+                        5 kusů
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout PDF</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                      <td>
+                        <div class="overviewTable__head">Stáhnout XLS</div>
+                        <a href="#" class="overviewTable__icon">
+                          <img src="./images/icons/download-green.svg" alt="" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+                <div class="pagination">
+                  <button class="pagination__button prev">
+                    <svg>
+                      <use xlink:href="#chevron-right"></use>
+                    </svg>
+                  </button>
+                  <div class="pagination__row">
+                    <a href="#" class="active"> 01 </a>
+                    <a href="#">02 </a>
+                    <a href="#"> 03 </a>
+                    <a href="#"> 04 </a>
+                    <a href="#"> 05 </a>
+                    <span> ... </span>
+                    <a href="#"> 100 </a>
+                  </div>
+                  <button class="pagination__button next">
+                    <svg>
+                      <use xlink:href="#chevron-right"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- sector end
+    =========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-logo">
+              <img src="./images/footer-logo.svg" alt="" />
+            </div>
+            <div class="footer__inner-links">
+              <p>Copyright 2022</p>
+              <a href="#"> Ochrana osobních údajů </a>
+              <a href="#"> Právní ujednání </a>
+              <a href="#"> Technická podpora </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+    </main>
+    <!-- Sprites
+    =========================================== -->
+    <!-- <svg>
+      <use xlink:href="#voice"></use>
+    </svg> -->
+
+    <svg style="display: none">
+      <symbol id="search" viewBox="0 0 26 26">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M25.712 21.6928L17.831 14.2783C19.9091 10.6307 19.4045 5.90036 16.2988 2.79418C12.5739 -0.931395 6.51403 -0.931395 2.79369 2.79418C-0.93123 6.51976 -0.93123 12.5807 2.79369 16.3017C4.65615 18.1645 7.1012 19.0959 9.54626 19.0959C11.1839 19.0959 12.8124 18.6692 14.2758 17.8341L21.6889 25.712C22.0422 26.0882 22.6385 26.0974 23.0055 25.7304L25.7304 23.005C26.0974 22.6425 26.0882 22.0507 25.712 21.6928ZM3.68363 15.4116C0.449559 12.177 0.449559 6.91893 3.68363 3.68429C5.30297 2.06926 7.42232 1.26174 9.54626 1.26174C11.6702 1.26174 13.7895 2.06926 15.4089 3.68429C18.643 6.91893 18.643 12.177 15.4089 15.4116C12.1748 18.6417 6.91771 18.6417 3.68363 15.4116ZM22.3679 24.4273L15.4364 17.0587C15.7346 16.8248 16.0282 16.577 16.2988 16.3017C16.5741 16.0264 16.8218 15.7374 17.0557 15.4391L24.423 22.3718L22.3679 24.4273Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="chevron-right" viewBox="0 0 7 19">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M6.87996 9.11852L0.644952 0.0763921C0.591601 -0.00265348 0.48134 -0.0232741 0.399535 0.0282774C-0.00949295 0.292908 -0.119753 0.825607 0.154118 1.22083L5.86272 9.5L0.150562 17.7792C-0.123309 18.1744 -0.0130495 18.7071 0.395978 18.9717C0.477784 19.0233 0.588044 19.0027 0.641395 18.9236L6.87996 9.88148C7.04001 9.65122 7.04001 9.34878 6.87996 9.11852Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="zoomIcon" viewBox="0 0 18 18">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M1.93409 1.93444C4.50971 -0.644812 8.70501 -0.644812 11.2838 1.93444C13.4339 4.08487 13.7832 7.35975 12.3445 9.88499L17.8006 15.0181C18.0611 15.2658 18.0674 15.6756 17.8134 15.9265L15.9269 17.8133C15.6728 18.0674 15.26 18.0611 15.0154 17.8006L9.88325 12.3467C8.87015 12.9248 7.74273 13.2202 6.60895 13.2202C4.91622 13.2202 3.22349 12.5754 1.93409 11.2858C-0.644698 8.70972 -0.644698 4.51368 1.93409 1.93444ZM11.8078 10.6886C11.6458 10.8951 11.4744 11.0952 11.2838 11.2858C11.0964 11.4764 10.8932 11.6479 10.6867 11.8099L15.4855 16.9112L16.9082 15.4882L11.8078 10.6886ZM6.60895 0.873513C5.13853 0.873513 3.67128 1.43256 2.55021 2.55066C0.311233 4.79003 0.311233 8.4302 2.55021 10.6696C4.78918 12.9058 8.42871 12.9058 10.6677 10.6696C12.9067 8.4302 12.9067 4.79003 10.6677 2.55066C9.54661 1.43256 8.07937 0.873513 6.60895 0.873513ZM6.88842 2.48078C6.97735 2.48078 7.04722 2.55066 7.04722 2.6396V6.17495H10.5788C10.6677 6.17495 10.7376 6.24483 10.7376 6.32741V6.88329C10.7376 6.97223 10.6677 7.04211 10.5788 7.04211H7.04722V10.0216C7.04722 10.4155 6.72645 10.7363 6.33265 10.7363C6.24372 10.7363 6.17386 10.6664 6.17386 10.5775V7.04528H3.19491C2.8011 7.04528 2.48034 6.72446 2.48034 6.33059C2.48034 6.24165 2.55021 6.17177 2.63913 6.17177H6.17386V2.6396C6.17386 2.55066 6.24372 2.48078 6.33265 2.48078H6.88842Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="cartIcon" viewBox="0 0 24 24">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M8.53295 17.1441C6.76663 17.1441 5.3331 18.5903 5.3331 20.3721C5.3331 22.1539 6.76663 23.6 8.53295 23.6C10.2993 23.6 11.7328 22.1539 11.7328 20.3721C11.7328 18.5903 10.2993 17.1441 8.53295 17.1441ZM8.53295 22.3088C7.47487 22.3088 6.61304 21.4395 6.61304 20.3721C6.61304 19.3047 7.47487 18.4353 8.53295 18.4353C9.59104 18.4353 10.4529 19.3047 10.4529 20.3721C10.4529 21.4395 9.59104 22.3088 8.53295 22.3088ZM17.9192 17.1441C16.1529 17.1441 14.7193 18.5903 14.7193 20.3721C14.7193 22.1539 16.1529 23.6 17.9192 23.6C19.6855 23.6 21.1191 22.1539 21.1191 20.3721C21.1191 18.5903 19.6855 17.1441 17.9192 17.1441ZM17.9192 22.3088C16.8611 22.3088 15.9993 21.4395 15.9993 20.3721C15.9993 19.3047 16.8611 18.4353 17.9192 18.4353C18.9773 18.4353 19.8391 19.3047 19.8391 20.3721C19.8391 21.4395 18.9773 22.3088 17.9192 22.3088ZM8.74628 1.08186C8.8444 0.617037 9.29665 0.320066 9.75743 0.419057L20.8332 2.78191C21.294 2.8809 21.5884 3.33712 21.4902 3.80195L21.2172 5.09312H23.1499C23.7557 5.09312 24.1653 5.71289 23.9349 6.28101L20.27 15.3193C20.1378 15.6421 19.8263 15.853 19.4807 15.853H9.80436C7.51326 15.853 5.52935 14.2562 5.02164 12.0009L3.64357 5.88074L2.914 2.94116H1.06662C0.477845 2.94116 0 2.45912 0 1.86518C0 1.74467 0.0938625 1.64998 0.213324 1.64998H3.24679C3.6393 1.64998 3.98062 1.91682 4.07448 2.30418L4.76565 5.09312H7.90578L8.74628 1.08186ZM22.5142 6.3843H5.06857L6.26745 11.7126C6.64717 13.3911 8.09777 14.5618 9.80436 14.5618H19.1949L22.5142 6.3843ZM3.76303 12.4098C3.87823 12.4098 3.97636 12.5045 3.97636 12.625V13.4858C3.97636 13.6063 3.88249 13.701 3.76303 13.701H1.49327C0.904493 13.701 0.426648 13.2189 0.426648 12.625C0.426648 12.5045 0.52051 12.4098 0.639971 12.4098H3.76303ZM3.17852 9.82745C3.29799 9.82745 3.39185 9.92213 3.39185 10.0426V10.9034C3.39185 11.0239 3.29799 11.1186 3.17852 11.1186H1.49327C0.904493 11.1186 0.426648 10.6366 0.426648 10.0426C0.426648 9.92213 0.52051 9.82745 0.639971 9.82745H3.17852ZM2.59828 7.24509C2.71775 7.24509 2.81161 7.33978 2.81161 7.46029V8.32107C2.81161 8.44158 2.71775 8.53627 2.59828 8.53627H1.49327C0.904493 8.53627 0.426648 8.05423 0.426648 7.46029C0.426648 7.33978 0.52051 7.24509 0.639971 7.24509H2.59828ZM9.91102 1.77049L9.21559 5.09743H19.9074L20.1463 3.95689L9.91102 1.77049Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="starIcon" viewBox="0 0 18 18">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M17.338 6.60878L11.8014 6.54697L10.0301 1.29907C9.84152 0.739665 9.04705 0.739665 8.85848 1.29907L7.09024 6.54697L1.55059 6.60878C0.960144 6.61496 0.712838 7.36908 1.1889 7.72141L5.63423 11.0284L3.98346 16.3134C3.80725 16.879 4.44716 17.3456 4.9325 17.0026L9.44583 13.7976L13.9623 17.0026C14.4445 17.3456 15.0875 16.879 14.9113 16.3134L13.2605 11.0284L17.6997 7.72141C18.1757 7.36908 17.9315 6.61496 17.338 6.60878ZM12.5279 10.4134C12.3177 10.571 12.228 10.843 12.3053 11.0933L13.749 15.7138L9.80442 12.9137C9.59112 12.7622 9.30363 12.7622 9.09033 12.9137L5.14271 15.7138L6.58635 11.0933C6.66364 10.843 6.57708 10.571 6.36378 10.4134L2.47798 7.5267L7.319 7.47107C7.58176 7.46798 7.81361 7.29799 7.89708 7.05074L9.44583 2.46424L10.9946 7.05074C11.078 7.30108 11.3099 7.46798 11.5727 7.47107L16.4137 7.5267L12.5279 10.4134Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="trashIcon" viewBox="0 0 16 18">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M9.65691 0.599609C9.88513 0.599609 10.0923 0.726346 10.1944 0.926767L10.9301 2.36803H15.005C15.3353 2.36803 15.6056 2.63329 15.6026 2.9575V5.90487C15.6026 6.22908 15.3323 6.49435 15.002 6.49435H14.0561L12.912 16.872C12.879 17.1727 12.6207 17.3996 12.3144 17.3996H6.13757C4.37489 17.3996 2.89449 16.0969 2.70531 14.3756L1.83748 6.49435H0.891586C0.561272 6.49435 0.291016 6.22908 0.291016 5.90487V2.9575C0.291016 2.63329 0.561272 2.36803 0.891586 2.36803H4.96646L5.70216 0.926767C5.80425 0.726346 6.01145 0.599609 6.23967 0.599609H9.65691ZM13.1522 6.49435H2.74435L3.60316 14.2783C3.7443 15.5546 4.83433 16.5154 6.14057 16.5154H12.0472L13.1522 6.49435ZM8.25458 7.52593C8.33866 7.52593 8.40472 7.59077 8.40472 7.67329V15.3365C8.40472 15.419 8.33866 15.4838 8.25458 15.4838H7.639C7.55792 15.4838 7.48885 15.419 7.48885 15.3365V8.26277C7.48885 7.85603 7.82517 7.52593 8.23957 7.52593H8.25458ZM10.6569 7.52593C10.7409 7.52593 10.807 7.59077 10.807 7.67329V15.3365C10.807 15.419 10.7409 15.4838 10.6569 15.4838H10.0413C9.9602 15.4838 9.89113 15.419 9.89113 15.3365V8.26277C9.89113 7.85603 10.2275 7.52593 10.6418 7.52593H10.6569ZM5.8523 7.52593C5.93638 7.52593 6.00244 7.59077 6.00244 7.67329V15.3365C6.00244 15.419 5.93638 15.4838 5.8523 15.4838H5.23671C5.15564 15.4838 5.08657 15.419 5.08657 15.3365V8.26277C5.08657 7.85603 5.42289 7.52593 5.83728 7.52593H5.8523ZM14.7047 3.25224H1.19187V5.61014H14.7047V3.25224ZM9.47374 1.48382H6.42584L5.97542 2.36803H9.92417L9.47374 1.48382Z"
+          fill="currentColor"
+        />
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

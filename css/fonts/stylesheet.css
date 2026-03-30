@@ -1,0 +1,26 @@
+@font-face {
+  font-family: "Lidl Font Cond Pro";
+  src: url("LidlFontCondPro-Bold.woff2") format("woff2"),
+    url("LidlFontCondPro-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lidl Font Cond Pro";
+  src: url("LidlFontCondPro-Regular.woff2") format("woff2"),
+    url("LidlFontCondPro-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lidl Font Cond Pro";
+  src: url("LidlFontCondPro-Semibold.woff2") format("woff2"),
+    url("LidlFontCondPro-Semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

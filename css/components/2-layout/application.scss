@@ -1,0 +1,195 @@
+.application {
+  &__slider {
+    margin: 0 -7px;
+  }
+  &Item {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    &:hover {
+      opacity: 1;
+      .applicationItem {
+        &__inner {
+          img {
+            transform: scale(1.1);
+          }
+        }
+      }
+    }
+    &__inner {
+      padding-bottom: 113%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+        transition: 0.3s ease;
+      }
+    }
+    &__rate {
+      left: 15px;
+    }
+    &__delete {
+      right: 15px;
+    }
+    button {
+      position: absolute;
+      top: 15px;
+      width: 30px;
+      height: 30px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.2s ease;
+      background-color: $white;
+      border-radius: 50%;
+      color: $black;
+      z-index: 2;
+      &:hover {
+        background-color: $primary;
+        color: $white;
+      }
+      svg {
+        width: 17px;
+        height: 17px;
+      }
+    }
+  }
+  &Upload {
+    width: 100%;
+    padding: 70px 20px;
+    border: 1px dashed #7e868f;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: 20px 0;
+    &.sm {
+      padding: 50px 20px;
+      margin: 0;
+    }
+    input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      z-index: 2;
+      cursor: pointer;
+    }
+  }
+  &Form {
+    padding: 24px;
+    background: #f5f8fc;
+    border: 1px solid #adc7e4;
+    border-radius: 10px;
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    &__info {
+      display: flex;
+      align-items: center;
+      margin-bottom: 18px;
+      h6 {
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        color: #00438f;
+        margin-right: 20px;
+      }
+      p {
+        display: flex;
+        align-items: center;
+        margin-right: 15px;
+        color: $gray-darker;
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 17px;
+        &:last-child {
+          margin: 0;
+        }
+        span {
+          width: 16px;
+          height: 16px;
+          display: flex;
+          margin-right: 5px;
+          margin-top: -3px;
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
+    .input {
+      &__outer {
+        width: calc(50% - 12px);
+        max-width: 438px;
+        margin: 12px 0;
+      }
+    }
+  }
+  .slick {
+    &-track {
+      display: flex !important;
+    }
+    &-slide {
+      margin: 0 7px;
+      height: unset !important;
+    }
+  }
+}
+// 650px
+@mixin application-sm-md-extra {
+  .application {
+    &Form {
+      padding: 25px 20px;
+      &__row {
+        margin-bottom: 15px;
+      }
+      .input {
+        &__outer {
+          width: calc(50% - 8px);
+          margin: 10px 0;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin application-xsm-sm {
+  .application {
+    &__slider {
+      margin: 0 -10px;
+    }
+    .slick {
+      &-list {
+        overflow: visible !important;
+      }
+      &-slide {
+        margin: 0 10px;
+      }
+    }
+    &Upload {
+      margin: 40px 0;
+    }
+    &Form {
+      &__row {
+        flex-direction: column;
+      }
+      .input {
+        &__outer {
+          width: 100%;
+          max-width: unset;
+          margin: 10px 0;
+        }
+      }
+    }
+  }
+}

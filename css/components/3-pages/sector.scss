@@ -1,0 +1,521 @@
+.sector {
+  padding: 40px 0 65px;
+  &__inner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    &-side {
+      width: 260px;
+    }
+    &-main {
+      width: calc(100% - 280px);
+      max-width: 964px;
+    }
+    &-title {
+      margin-bottom: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      h4 {
+        width: calc(55% - 10px);
+        color: #22232b;
+        font-weight: 600;
+      }
+    }
+    &-foot {
+      display: flex;
+      justify-content: flex-end;
+    }
+    &-image {
+      display: flex;
+      width: 100%;
+      margin-bottom: 40px;
+      img {
+        width: 100%;
+      }
+    }
+    &-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 0 -12px;
+    }
+    &-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 50px;
+    }
+    &-breadcrumb {
+      display: flex;
+      align-items: center;
+      width: calc(100% - 120px);
+      a {
+        font-weight: 400;
+        color: $black;
+        position: relative;
+        white-space: nowrap;
+        &::before {
+          position: absolute;
+          bottom: 1px;
+          left: 0;
+          width: 100%;
+          height: 1px;
+          content: "";
+          background-color: $black;
+        }
+      }
+      p {
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      svg {
+        width: 7px;
+        min-width: 7px;
+        height: 16px;
+        margin: 0 10px;
+      }
+    }
+    &-buttons {
+      display: flex;
+      a,
+      button {
+        width: 50px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 8px;
+        margin-right: 12px;
+        cursor: pointer;
+        transition: 0.3s ease;
+        &:hover {
+          opacity: 0.8;
+        }
+        &.edit {
+          background-color: #d6e3f1;
+        }
+        &.del {
+          background-color: #e60a14;
+        }
+        &:last-child {
+          margin: 0;
+        }
+        img {
+          width: 60%;
+        }
+      }
+    }
+  }
+  &Select {
+    display: flex;
+    position: relative;
+    &__outer {
+      width: calc(45% - 15px);
+      max-width: 344px;
+      p {
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        color: $primary;
+        opacity: 0.5;
+        margin-bottom: 5px;
+      }
+    }
+    select {
+      width: 100%;
+      font-family: $mainFont;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 22px;
+      color: $gray-darker;
+      padding: 8px 56px 8px 16px;
+      -webkit-appearance: none;
+      background: $white;
+      border: 1px solid $gray;
+      border-radius: 2px;
+    }
+    svg {
+      position: absolute;
+      top: 50%;
+      right: 20px;
+      transform: translateY(-50%) rotate(90deg);
+      height: 24px;
+      width: 8px;
+      color: $gray-darker;
+      z-index: 2;
+    }
+  }
+  &Info {
+    padding: 10px 0 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    &__image {
+      width: 150px;
+      height: 150px;
+      display: flex;
+      img {
+        @include fullImage;
+      }
+    }
+    &__content {
+      width: calc(100% - 170px);
+      max-width: 780px;
+      p {
+        margin-bottom: 20px;
+        color: $gray;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+  &Item {
+    margin: 15px 12px;
+    width: calc(33.3% - 24px);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background: $white;
+    box-shadow: 0px 4px 6px 3px rgba(0, 0, 0, 0.35);
+    &__zoom {
+      position: absolute;
+      z-index: 2;
+      top: 10px;
+      right: 10px;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: $white;
+      border-radius: 50%;
+      color: $gray-darker;
+      svg {
+        width: 47%;
+        height: 47%;
+      }
+    }
+    &__image {
+      width: 100%;
+      padding-bottom: 75%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+    &__content {
+      padding: 16px;
+    }
+    &__title {
+      margin-bottom: 10px;
+      h6 {
+        color: $primary;
+        margin-bottom: 15px;
+        line-height: 26px;
+        height: 52px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      p {
+        line-height: 20px;
+        height: 40px;
+        color: $gray-darker;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-all;
+      }
+    }
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 15px;
+      &-info {
+        display: flex;
+        align-items: center;
+      }
+      h6 {
+        color: #00438f;
+        margin-right: 5px;
+      }
+      p {
+        display: flex;
+        align-items: center;
+        margin-right: 10px;
+        line-height: 16px;
+        color: $gray-darker;
+        &:last-child {
+          margin: 0;
+        }
+        span {
+          width: 16px;
+          height: 16px;
+          display: flex;
+          margin-right: 5px;
+          margin-top: -3px;
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+// 1180px
+@mixin sector-xlg-xxlg {
+  .sector {
+    &__inner {
+      &-row {
+        margin: 0 -8px;
+      }
+      &-top {
+        margin-bottom: 40px;
+      }
+      &-buttons {
+        a,
+        button {
+          width: 42px;
+          height: 42px;
+        }
+      }
+    }
+    &Item {
+      margin: 10px 8px;
+      width: calc(33.3% - 16px);
+      .button {
+        font-size: 16px;
+        line-height: 20px;
+        span {
+          width: 20px;
+          height: 20px;
+          margin-right: 10px;
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin sector-lg-xlg {
+  .sector {
+    &__inner {
+      flex-direction: column;
+      position: relative;
+      padding-top: 80px;
+      &-side {
+        width: 100%;
+        margin-bottom: 30px;
+      }
+      &-main {
+        width: 100%;
+        max-width: unset;
+      }
+      &-title {
+        margin-bottom: 30px;
+      }
+      .search {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+      }
+    }
+  }
+}
+// 930px
+@mixin sector-md-lg {
+  .sector {
+    &__inner {
+      &-row {
+        margin: 0 -10px;
+      }
+    }
+    &Item {
+      width: calc(50% - 20px);
+      margin: 10px;
+    }
+  }
+}
+// 750px
+@mixin sector-sm-md {
+  .sector {
+    &__inner {
+      &-title {
+        flex-direction: column;
+        align-items: flex-start;
+        h4 {
+          margin-bottom: 30px;
+          width: 100%;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+      &-breadcrumb {
+        width: calc(100% - 90px);
+        p {
+          font-size: 16px;
+          line-height: 24px;
+        }
+      }
+      &-buttons {
+        a,
+        button {
+          width: 36px;
+          height: 36px;
+          margin-right: 10px;
+          img {
+            max-width: 20px;
+          }
+        }
+      }
+    }
+    &Select {
+      &__outer {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+    &Info {
+      padding: 0 0 20px 0;
+    }
+  }
+}
+// 650px
+@mixin sector-sm-md-extra {
+  .sector {
+    &__inner {
+      &-row {
+        margin: 0;
+        flex-direction: column;
+      }
+      &-top {
+        &.sm {
+          margin-bottom: 30px;
+        }
+      }
+    }
+    &Item {
+      width: 100%;
+      margin: 0 0 30px 0;
+      &:nth-child(n + 5) {
+        display: none;
+      }
+      &:nth-child(4) {
+        margin: 0;
+      }
+      &__title {
+        h6 {
+          display: block;
+          height: unset;
+        }
+        p {
+          display: block;
+          height: unset;
+        }
+      }
+      &__zoom {
+        display: none;
+      }
+      &__row {
+        justify-content: flex-start;
+        h6 {
+          margin-right: 15px;
+        }
+      }
+      .button {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+    &Info {
+      flex-direction: column;
+      margin-bottom: 40px;
+      padding: 0;
+      &__image {
+        width: 100%;
+        padding-bottom: 100%;
+        height: unset;
+        position: relative;
+        margin-bottom: 30px;
+        img {
+          position: absolute;
+          top: 0;
+          left: 0;
+        }
+      }
+      &__content {
+        width: 100%;
+      }
+    }
+  }
+}
+// 540px
+@mixin sector-xsm-sm {
+  .sector {
+    padding: 40px 0 60px;
+    &__inner {
+      &-image {
+        margin-bottom: 30px;
+      }
+      &-foot {
+        justify-content: center;
+      }
+    }
+    &Select {
+      &__outer {
+        width: 100%;
+        max-width: 400px;
+        p {
+          font-size: 12px;
+          line-height: 17px;
+        }
+      }
+    }
+  }
+}
+// 390px
+@mixin sector-xxxsm-xxsm {
+  .sector {
+    &__inner {
+      &-breadcrumb {
+        width: calc(100% - 90px);
+        p {
+          font-size: 12px;
+          line-height: 16px;
+        }
+        a {
+          font-size: 14px;
+          line-height: 20px;
+        }
+        svg {
+          width: 5px;
+          height: 14px;
+          min-width: 5px;
+          margin: 0 7px;
+        }
+      }
+      &-buttons {
+        a,
+        button {
+          width: 32px;
+          height: 32px;
+          margin-right: 6px;
+        }
+      }
+    }
+  }
+}

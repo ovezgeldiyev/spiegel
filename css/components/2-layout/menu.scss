@@ -1,0 +1,185 @@
+.menu {
+  width: 100%;
+  &__title {
+    h6 {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 25px;
+      color: $gray;
+    }
+  }
+  &__foot {
+    padding: 15px 30px;
+  }
+  &Item {
+    &__head {
+      position: relative;
+      border-bottom: 1px solid rgba($gray, 0.15);
+      padding: 15px 30px 15px 30px;
+      color: $gray;
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 15px;
+        height: 5px;
+        content: "";
+        background-color: $primary;
+        opacity: 1;
+        transition: 0.2s ease;
+        transform: translateY(-50%);
+      }
+    }
+    &__body {
+      opacity: 0;
+      overflow: hidden;
+      max-height: 0;
+      transition: 0.4s ease;
+      &.active {
+        opacity: 1;
+        max-height: unset;
+      }
+    }
+    &__link {
+      display: flex;
+      width: 100%;
+      position: relative;
+      border-bottom: 1px solid rgba($gray, 0.15);
+      padding: 10px 30px;
+      color: $gray;
+      &:last-child {
+        border: unset;
+      }
+      &.active {
+        color: $primary;
+        font-weight: 600;
+        &::before {
+          position: absolute;
+          top: 50%;
+          left: 0;
+          width: 15px;
+          height: 5px;
+          content: "";
+          background-color: $primary;
+          opacity: 1;
+          transition: 0.2s ease;
+          transform: translateY(-50%);
+        }
+      }
+      &:hover {
+        opacity: 1;
+        color: $primary;
+      }
+    }
+    h6 {
+      font-weight: 400;
+    }
+    .drop {
+      color: $primary;
+      cursor: pointer;
+      &.active {
+        svg {
+          transform: rotate(90deg);
+        }
+      }
+      h6 {
+        font-weight: 600;
+      }
+    }
+  }
+  &Sector {
+    &__head {
+      position: relative;
+      border-bottom: 1px solid rgba($gray, 0.15);
+      padding: 15px 30px 15px 50px;
+      color: $gray;
+    }
+    &__body {
+      opacity: 0;
+      overflow: hidden;
+      max-height: 0;
+      transition: 0.4s ease;
+      &.active {
+        opacity: 1;
+        max-height: unset;
+      }
+    }
+    &__link {
+      display: flex;
+      width: 100%;
+      position: relative;
+      border-bottom: 1px solid rgba($gray, 0.15);
+      padding: 10px 30px 10px 50px;
+      color: $gray;
+      &:hover {
+        opacity: 1;
+        color: $primary;
+      }
+    }
+  }
+  &Tab {
+    &__head {
+      position: relative;
+      border-bottom: 1px solid rgba($gray, 0.15);
+      padding: 15px 30px 15px 56px;
+      color: $gray;
+      &.active {
+        color: $primary;
+        h6 {
+          font-weight: 600;
+        }
+        svg {
+          transform: rotate(90deg);
+        }
+      }
+    }
+    &__link {
+      display: flex;
+      width: 100%;
+      position: relative;
+      border-bottom: 1px solid rgba($gray, 0.15);
+      padding: 10px 30px 10px 56px;
+      color: $gray;
+      &:hover {
+        opacity: 1;
+        color: $primary;
+      }
+    }
+    &__body {
+      opacity: 0;
+      overflow: hidden;
+      max-height: 0;
+      transition: 0.4s ease;
+      display: flex;
+      flex-direction: column;
+      &.active {
+        opacity: 1;
+        max-height: unset;
+      }
+      a {
+        color: $gray;
+        padding: 10px 20px 10px 88px;
+        border-bottom: 1px solid rgba($gray, 0.15);
+        position: relative;
+        &:hover {
+          opacity: 1;
+          color: $primary;
+        }
+      }
+    }
+  }
+  &__chevron {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    width: 7px;
+    height: 19px;
+    display: flex;
+    transform: translateY(-50%);
+    svg {
+      width: 100%;
+      height: 100%;
+      transition: 0.2s ease;
+    }
+  }
+}

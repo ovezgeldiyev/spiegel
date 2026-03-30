@@ -1,0 +1,121 @@
+.login {
+  padding: 95px 0 60px;
+  .auto__container {
+    max-width: 1300px;
+  }
+  &__inner {
+    background-color: $bg-light;
+    border-radius: 10px;
+    border: 1px solid #adc7e4;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    padding-right: 0;
+  }
+  &Content {
+    position: relative;
+    width: 45%;
+    max-width: 516px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: $primary;
+    min-height: 670px;
+    color: $white;
+    border-radius: 10px;
+    overflow: hidden;
+    &__shape {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 90%;
+      display: flex;
+      align-items: flex-start;
+      opacity: 0.2;
+      pointer-events: none;
+      &.right {
+        top: unset;
+        bottom: 0;
+        left: unset;
+        right: 0;
+        align-items: flex-end;
+        img {
+          transform: scale(-1);
+        }
+      }
+      img {
+        width: 100%;
+      }
+    }
+  }
+  &Form {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    h2 {
+      color: $primary;
+      margin-bottom: 40px;
+    }
+    .inputL {
+      width: 100%;
+      max-width: 344px;
+      margin-bottom: 20px;
+      &:last-of-type {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 1180px
+@mixin login-xlg-xxlg {
+  .login {
+    padding: 60px 0;
+    &Content {
+      min-height: 500px;
+    }
+    &Form {
+      padding: 30px;
+    }
+  }
+}
+// 930px
+@mixin login-md-lg {
+  .login {
+    padding: 40px 0 50px;
+    &Content {
+      min-height: 420px;
+    }
+    &Form {
+      padding: 20px;
+      h2 {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}
+// 650px
+@mixin login-sm-md-extra {
+  .login {
+    &__inner {
+      flex-direction: column;
+      padding: 10px;
+    }
+    &Content {
+      width: 100%;
+      max-width: unset;
+      min-height: 382px;
+    }
+    &Form {
+      padding: 30px 12px;
+      width: 100%;
+      h2 {
+        margin-bottom: 30px;
+      }
+    }
+  }
+}

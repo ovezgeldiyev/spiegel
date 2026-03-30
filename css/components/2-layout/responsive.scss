@@ -1,0 +1,290 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  @include hero-xxxlg-xxxxlg;
+}
+// 1260px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+  @include overview-xlg-xxlg-extra;
+  @include shopping-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 50px;
+    line-height: 120%;
+  }
+  h6 {
+    font-size: 20px;
+    line-height: 136%;
+    &.ex {
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+  p {
+    &.ex {
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+  body {
+    font-size: 20px;
+    line-height: 136%;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include login-xlg-xxlg;
+  @include sector-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include overview-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 45px;
+  }
+  h2 {
+    font-size: 40px;
+  }
+  h3 {
+    font-size: 32px;
+    line-height: 100%;
+  }
+  h4 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+  .main {
+    padding-top: 116px;
+    &.sm {
+      padding-top: 68px;
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include sector-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 35px;
+  }
+  h3 {
+    font-size: 28px;
+  }
+  @include hero-md-lg;
+  @include login-md-lg;
+  @include graphics-md-lg;
+  @include sector-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 35px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 24px;
+  }
+  .button {
+    font-size: 16px;
+    line-height: 19px;
+    &.solid {
+      font-size: 16px;
+      line-height: 19px;
+      padding: 10px 16px;
+    }
+    &.primary {
+      padding: 11px 16px;
+    }
+    span {
+      width: 18px;
+      height: 18px;
+      margin-right: 10px;
+    }
+  }
+  @include hero-sm-md;
+  @include graphics-sm-md;
+  @include sector-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  .input {
+    &__outer {
+      p {
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 17px;
+      }
+    }
+    & > input,
+    select,
+    textarea {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 22px;
+      padding: 8px 40px 8px 16px;
+    }
+    svg {
+      width: 7px;
+      height: 19px;
+    }
+  }
+  @include hero-sm-md-extra;
+  @include login-sm-md-extra;
+  @include sector-sm-md-extra;
+  @include footer-sm-md-extra;
+  @include info-sm-md-extra;
+  @include application-sm-md-extra;
+  @include overview-sm-md-extra;
+  @include shopping-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h1 {
+    font-size: 32px;
+  }
+  h2 {
+    font-size: 28px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  .search {
+    input {
+      padding: 16px 12px 16px 38px;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 17px;
+    }
+    button {
+      width: 16px;
+      height: 16px;
+    }
+  }
+  .pagination {
+    max-width: 380px;
+    &__row {
+      a {
+        &:nth-child(4) {
+          display: none;
+        }
+        &:nth-child(5) {
+          display: none;
+        }
+      }
+    }
+  }
+  .spinBox {
+    &__outer {
+      h6 {
+        font-size: 12px;
+        line-height: 16px;
+      }
+    }
+  }
+  .menu {
+    &.uniq {
+      .menu {
+        &__foot {
+          display: none;
+        }
+        &Item {
+          &__link {
+            width: unset;
+            display: none;
+            border: unset;
+            padding: 5px 30px 5px 0;
+            &::before {
+              display: none;
+            }
+            &.active {
+              display: inline-flex;
+            }
+            svg {
+              transform: rotate(90deg);
+            }
+          }
+        }
+      }
+    }
+    &Item {
+      &__head {
+        width: unset;
+        border: unset;
+        display: inline-flex;
+        padding: 5px 30px 5px 0;
+        &::before {
+          display: none;
+        }
+        svg {
+          transform: rotate(90deg);
+        }
+      }
+      &__link {
+        display: none
+      }
+    }
+  }
+  @include hero-xsm-sm;
+  @include graphics-xsm-sm;
+  @include sector-xsm-sm;
+  @include application-xsm-sm;
+  @include overview-xsm-sm;
+  @include shopping-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  .pagination {
+    max-width: 300px;
+    &__button {
+      width: 40px;
+      height: 40px;
+      svg {
+        width: 6px;
+        height: 15px;
+        border-radius: 5px;
+      }
+    }
+    &__row {
+      a,
+      span {
+        width: 40px;
+        height: 40px;
+        font-size: 15px;
+        line-height: 20px;
+        border-radius: 5px;
+        &:nth-child(3) {
+          display: none;
+        }
+      }
+    }
+  }
+  @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  @include sector-xxxsm-xxsm;
+  @include info-xxxsm-xxsm;
+}

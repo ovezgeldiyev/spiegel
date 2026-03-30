@@ -1,0 +1,270 @@
+.info {
+  width: 100%;
+  background: #f5f8fc;
+  border: 1px solid #d6e3f1;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  &__col {
+    width: calc(55% - 10px);
+    max-width: 500px;
+  }
+  &Slider {
+    margin-bottom: 20px;
+  }
+  &Slide {
+    border-radius: 10px;
+    overflow: hidden;
+    &__inner {
+      padding-bottom: 100%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+  }
+  &Swiper {
+    padding: 20px 10px;
+    background: #ffffff;
+    border: 1px solid #d6e3f1;
+    border-radius: 10px;
+    .slick {
+      &-current {
+        border-color: $primary;
+        opacity: 1;
+      }
+    }
+  }
+  &Swipe {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    transition: 0.3s ease;
+    opacity: 0.4;
+    margin: 0 10px;
+    cursor: pointer;
+    &__inner {
+      padding-bottom: 100%;
+      position: relative;
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        @include fullImage;
+      }
+    }
+  }
+  &Content {
+    width: calc(45% - 10px);
+    max-width: 394px;
+    &__title {
+      margin-bottom: 16px;
+      p {
+        color: $gray;
+        word-break: break-all;
+      }
+    }
+    &__row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      &-info {
+        display: flex;
+        align-items: center;
+      }
+      h6 {
+        color: #00438f;
+        margin-right: 5px;
+      }
+      p {
+        display: flex;
+        align-items: center;
+        margin-right: 10px;
+        line-height: 16px;
+        color: $gray-darker;
+        &:last-child {
+          margin: 0;
+        }
+        span {
+          width: 16px;
+          height: 16px;
+          display: flex;
+          margin-right: 5px;
+          margin-top: -3px;
+          img {
+            width: 100%;
+          }
+        }
+      }
+    }
+    h4 {
+      margin-bottom: 20px;
+      color: $gray-darker;
+    }
+    ul {
+      margin-bottom: 20px;
+      li {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+        &:last-child {
+          margin: 0;
+        }
+        p {
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 20px;
+          color: $black;
+          &:last-child {
+            color: $gray;
+            text-align: end;
+          }
+        }
+      }
+    }
+    .button {
+      margin-bottom: 22px;
+    }
+  }
+  &Download {
+    display: flex;
+    background: #f7faf8;
+    overflow: hidden;
+    &__content {
+      width: calc(100% - 66px);
+      padding: 15px;
+      border: 1px solid #bed8c8;
+      border-radius: 10px 0 0 10px;
+      border-right: unset;
+    }
+    &__btn {
+      background: #348553;
+      width: 66px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 0 10px 10px 0;
+      img {
+        width: 40%;
+      }
+    }
+    p {
+      color: #348553;
+      margin-bottom: 4px;
+    }
+    h6 {
+      color: #348553;
+      font-weight: 600;
+    }
+  }
+  .slick {
+    &-track {
+      display: flex !important;
+    }
+    &-slide {
+      height: unset !important;
+    }
+  }
+}
+// 1180px
+@mixin info-xlg-xxlg {
+  .info {
+    &Swiper {
+      padding: 12px 6px;
+    }
+    &Swipe {
+      margin: 0 6px;
+    }
+    &Content {
+      &__row {
+        margin-bottom: 14px;
+        h6,
+        p {
+          &.ex {
+            font-size: 12px;
+            line-height: 16px;
+          }
+        }
+      }
+      ul {
+        li {
+          margin-bottom: 5px;
+          p {
+            font-size: 12px;
+            line-height: 16px;
+          }
+        }
+      }
+    }
+  }
+}
+// 1024px
+@mixin info-lg-xlg {
+  .info {
+  }
+}
+// 930px
+@mixin info-md-lg {
+  .info {
+  }
+}
+// 650px
+@mixin info-sm-md-extra {
+  .info {
+    flex-direction: column;
+    padding: 30px;
+    &__col {
+      width: 100%;
+      max-width: unset;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 32px;
+    }
+    &Content {
+      width: 100%;
+      max-width: unset;
+      &__row {
+        margin-bottom: 20px;
+      }
+      ul {
+        li {
+          margin-bottom: 10px;
+        }
+      }
+    }
+    &Slider {
+      width: 100%;
+    }
+    &Swiper {
+      width: 86%;
+      margin: 0 -8px;
+      padding: 10px 5px;
+    }
+    &Swipe {
+      margin: 0 8px;
+    }
+    &Download {
+      p {
+        font-size: 12px;
+        line-height: 16px;
+      }
+    }
+  }
+}
+// 390px
+@mixin info-xxxsm-xxsm {
+  .info {
+    padding: 16px;
+    &Swiper {
+      width: 95%;
+    }
+  }
+}
